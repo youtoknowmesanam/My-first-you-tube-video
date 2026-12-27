@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090a0f" />
+    <title>5 Puzzles That Trick Your Brain</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%23dfff00%22/><text x=%2232%22 y=%2245%22 text-anchor=%22middle%22 font-size=%2242%22 font-family=%22Arial%22 font-weight=%22700%22 fill=%22%23111300%22>5</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Puzzle video home">
+          <span class="brand-mark">5</span>
+          <span>Brain Benders</span>
+        </a>
+        <div class="progress-track" aria-label="Video progress">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <span class="progress-label" id="progressLabel">1 / 7</span>
+      </header>
+
+      <section class="stage" id="stage" aria-live="polite">
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+
+        <article class="slide is-active" data-kind="intro">
+          <div class="eyebrow">Brain challenge</div>
+          <h1><span>5 puzzles.</span><br />Can you get all 5?</h1>
+          <p>Five puzzles. Ten seconds each. Keep your score.</p>
+          <button class="primary-button" id="startButton" type="button">
+            Start challenge
+            <span aria-hidden="true">→</span>
+          </button>
+        </article>
+
+        <article class="slide" data-kind="puzzle">
+          <div class="puzzle-number">Puzzle 01</div>
+          <h2>You’re running a race and pass the person in second place. What place are you in now?</h2>
+          <div class="answer" hidden>Second place</div>
+        </article>
+
+        <article class="slide" data-kind="puzzle">
+          <div class="puzzle-number">Puzzle 02</div>
+          <h2>A bat and a ball cost $1.10 together. The bat costs $1 more than the ball. How much is the ball?</h2>
+          <div class="answer" hidden>5 cents</div>
+        </article>
+
+        <article class="slide" data-kind="puzzle">
+          <div class="puzzle-number">Puzzle 03</div>
+          <h2>A patch of lily pads doubles in size every day. It covers the whole lake in 48 days. On which day does it cover half the lake?</h2>
+          <div class="answer" hidden>Day 47</div>
+        </article>
+
+        <article class="slide" data-kind="puzzle">
+          <div class="puzzle-number">Puzzle 04</div>
+          <h2>Three switches are outside a closed room. One controls an old-style light bulb inside. How do you find the right switch?</h2>
+          <div class="answer" hidden>Turn on switch 1 for a few minutes, then turn it off. Turn on switch 2 and go in.</div>
+        </article>
+
+        <article class="slide" data-kind="puzzle">
+          <div class="puzzle-number">Puzzle 05</div>
+          <h2>You have two ropes and a lighter. Each rope takes exactly 60 minutes to burn. How do you measure exactly 45 minutes?</h2>
+          <div class="answer" hidden>Light the first rope at both ends and the second rope at one end. When the first rope is gone, light the other end of the second.</div>
+        </article>
+
+        <article class="slide" data-kind="outro">
+          <div class="eyebrow">Challenge complete</div>
+          <h1>How many did you get?</h1>
+          <p>Comment your score out of five.</p>
+          <button class="primary-button" id="restartButton" type="button">
+            Play again
+            <span aria-hidden="true">↻</span>
+          </button>
+        </article>
+      </section>
+
+      <footer class="controls">
+        <button class="icon-button" id="previousButton" type="button" aria-label="Previous slide">←</button>
+        <button class="timer-button" id="timerButton" type="button" aria-label="Pause countdown">
+          <svg class="timer-ring" viewBox="0 0 64 64" aria-hidden="true">
+            <circle class="ring-track" cx="32" cy="32" r="28"></circle>
+            <circle class="ring-progress" id="ringProgress" cx="32" cy="32" r="28"></circle>
+          </svg>
+          <span id="timerText">10</span>
+        </button>
+        <button class="icon-button" id="nextButton" type="button" aria-label="Next slide">→</button>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

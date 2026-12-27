@@ -1,2 +1,11 @@
 # My-first-you-tube-video
-https://claude.ai/code/artifact/1b890905-2651-4b54-b909-f328e9a6fb0b
+
+A responsive, interactive browser presentation for **“5 Puzzles That Trick Your Brain.”**
+
+Open `index.html` directly, or serve the project locally:
+
+```bash
+python3 -m http.server 4173
+```
+
+Then visit `http://localhost:4173`.
